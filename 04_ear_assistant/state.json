@@ -1,0 +1,917 @@
+{
+ "disclaimer": "Synthetic demo data. Wellness only, not medical.",
+ "samples": [
+  {
+   "t": "2026-12-09T09:02:00",
+   "stress": 0.045,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:03:00",
+   "stress": 0.069,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:04:00",
+   "stress": 0.03,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:05:00",
+   "stress": 0.079,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:06:00",
+   "stress": 0.078,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:07:00",
+   "stress": 0.053,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:08:00",
+   "stress": 0.04,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:09:00",
+   "stress": 0.006,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:10:00",
+   "stress": 0.005,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:11:00",
+   "stress": 0.072,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:12:00",
+   "stress": 0.074,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:13:00",
+   "stress": 0.025,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:14:00",
+   "stress": 0.002,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:15:00",
+   "stress": 0.009,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:16:00",
+   "stress": 0.059,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:17:00",
+   "stress": 0.108,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:18:00",
+   "stress": 0.021,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:19:00",
+   "stress": 0.034,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:20:00",
+   "stress": 0.043,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:21:00",
+   "stress": 0.012,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:22:00",
+   "stress": 0.13,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:23:00",
+   "stress": 0.222,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:24:00",
+   "stress": 0.364,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:25:00",
+   "stress": 0.108,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:26:00",
+   "stress": 0.064,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:27:00",
+   "stress": 0.016,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:28:00",
+   "stress": 0.214,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:29:00",
+   "stress": 0.03,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:30:00",
+   "stress": 0.044,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:31:00",
+   "stress": 0.119,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:32:00",
+   "stress": 0.116,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:33:00",
+   "stress": 0.048,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:34:00",
+   "stress": 0.111,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:35:00",
+   "stress": 0.174,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:36:00",
+   "stress": 0.063,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:37:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:38:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:39:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:40:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:41:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:42:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:43:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:44:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:45:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:46:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:47:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:48:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:49:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:50:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:51:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:52:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:53:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:54:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:55:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:56:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:57:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:58:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T09:59:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:00:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:01:00",
+   "stress": 0.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:02:00",
+   "stress": 0.011,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:03:00",
+   "stress": 0.017,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:04:00",
+   "stress": 0.004,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:05:00",
+   "stress": 0.015,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:06:00",
+   "stress": 0.007,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:07:00",
+   "stress": 0.005,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:08:00",
+   "stress": 0.01,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:09:00",
+   "stress": 0.007,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:10:00",
+   "stress": 0.034,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:11:00",
+   "stress": 0.217,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:12:00",
+   "stress": 0.035,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:13:00",
+   "stress": 0.011,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:14:00",
+   "stress": 0.052,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:15:00",
+   "stress": 0.145,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:16:00",
+   "stress": 0.068,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:17:00",
+   "stress": 0.006,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:18:00",
+   "stress": 0.008,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:19:00",
+   "stress": 0.004,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:20:00",
+   "stress": 0.024,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:21:00",
+   "stress": 0.036,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:22:00",
+   "stress": 0.032,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:23:00",
+   "stress": 0.019,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:24:00",
+   "stress": 0.007,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:25:00",
+   "stress": 0.005,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:26:00",
+   "stress": 0.003,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:27:00",
+   "stress": 0.008,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:28:00",
+   "stress": 0.013,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:29:00",
+   "stress": 0.021,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:30:00",
+   "stress": 0.01,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:31:00",
+   "stress": 0.002,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:32:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:33:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:34:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:35:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:36:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:37:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:38:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:39:00",
+   "stress": 0.054,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:40:00",
+   "stress": 0.019,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:41:00",
+   "stress": 0.034,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:42:00",
+   "stress": 0.032,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:43:00",
+   "stress": 0.101,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:44:00",
+   "stress": 0.109,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:45:00",
+   "stress": 0.019,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:46:00",
+   "stress": 0.01,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:47:00",
+   "stress": 0.003,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:48:00",
+   "stress": 0.03,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:49:00",
+   "stress": 0.023,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:50:00",
+   "stress": 0.004,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:51:00",
+   "stress": 0.01,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:52:00",
+   "stress": 0.109,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:53:00",
+   "stress": 0.082,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:54:00",
+   "stress": 0.002,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:55:00",
+   "stress": 0.007,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:56:00",
+   "stress": 0.305,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:57:00",
+   "stress": 0.349,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:58:00",
+   "stress": 0.155,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T10:59:00",
+   "stress": 0.018,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:00:00",
+   "stress": 0.004,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:01:00",
+   "stress": 0.006,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:02:00",
+   "stress": 0.013,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:03:00",
+   "stress": 0.013,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:04:00",
+   "stress": 0.006,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:05:00",
+   "stress": 0.014,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:06:00",
+   "stress": 0.068,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:07:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:08:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:09:00",
+   "stress": 0.999,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:10:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:11:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:12:00",
+   "stress": 0.999,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:13:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:14:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:15:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:16:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:17:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:18:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:19:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:20:00",
+   "stress": 1.0,
+   "in_conversation": true
+  },
+  {
+   "t": "2026-12-09T11:21:00",
+   "stress": 0.999,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:22:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:23:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:24:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:25:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:26:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:27:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:28:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:29:00",
+   "stress": 0.999,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:30:00",
+   "stress": 1.0,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:31:00",
+   "stress": 0.292,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:32:00",
+   "stress": 0.672,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:33:00",
+   "stress": 0.049,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:34:00",
+   "stress": 0.426,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:35:00",
+   "stress": 0.246,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:36:00",
+   "stress": 0.031,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:37:00",
+   "stress": 0.039,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:38:00",
+   "stress": 0.191,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:39:00",
+   "stress": 0.087,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:40:00",
+   "stress": 0.427,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:41:00",
+   "stress": 0.085,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:42:00",
+   "stress": 0.185,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:43:00",
+   "stress": 0.12,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:44:00",
+   "stress": 0.681,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:45:00",
+   "stress": 0.268,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:46:00",
+   "stress": 0.052,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:47:00",
+   "stress": 0.025,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:48:00",
+   "stress": 0.024,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:49:00",
+   "stress": 0.038,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:50:00",
+   "stress": 0.193,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:51:00",
+   "stress": 0.038,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:52:00",
+   "stress": 0.097,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:53:00",
+   "stress": 0.193,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:54:00",
+   "stress": 0.035,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:55:00",
+   "stress": 0.069,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:56:00",
+   "stress": 0.181,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:57:00",
+   "stress": 0.29,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:58:00",
+   "stress": 0.028,
+   "in_conversation": false
+  },
+  {
+   "t": "2026-12-09T11:59:00",
+   "stress": 0.08,
+   "in_conversation": false
+  }
+ ],
+ "nudges": [
+  {
+   "t": "2026-12-09T09:46:00",
+   "kind": "stress_break",
+   "text": "Your heart rate has been elevated for about ten minutes. Want a two-minute breathing pause?",
+   "channel": "voice"
+  },
+  {
+   "t": "2026-12-09T11:21:00",
+   "kind": "stress_break",
+   "text": "Your heart rate has been elevated for about ten minutes. Want a two-minute breathing pause?",
+   "channel": "voice"
+  }
+ ],
+ "sleep": {
+  "hours_asleep": 6.2,
+  "deep_fraction": 0.34,
+  "rem_fraction": 0.13
+ },
+ "voice": {
+  "note": "voice arousal model: see 03_voice_arousal; plug a live feed here"
+ }
+}

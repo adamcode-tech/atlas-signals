@@ -1,0 +1,18 @@
+{
+  "raw/logreg": {
+    "f1": 0.735,
+    "auc": 0.823
+  },
+  "raw/random_forest": {
+    "f1": 0.758,
+    "auc": 0.823
+  },
+  "speaker_normalised/logreg": {
+    "f1": 0.811,
+    "auc": 0.881
+  },
+  "speaker_normalised/random_forest": {
+    "f1": 0.827,
+    "auc": 0.923
+  }
+}

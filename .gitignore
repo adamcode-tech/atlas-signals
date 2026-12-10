@@ -1,0 +1,10 @@
+# never commit secrets or local data
+.env
+.env.*
+*.pkl
+wesad_windows.csv
+__pycache__/
+.venv/
+data/
+.pytest_cache/
+.DS_Store

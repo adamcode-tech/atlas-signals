@@ -1,0 +1,12 @@
+{
+  "kappa_pooled": 0.705,
+  "kappa_per_night_mean": 0.7,
+  "kappa_per_night_std": 0.098,
+  "accuracy": 0.798,
+  "f1_per_stage": {
+    "wake": 0.905,
+    "light": 0.791,
+    "deep": 0.859,
+    "rem": 0.569
+  }
+}

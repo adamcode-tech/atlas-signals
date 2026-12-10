@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+neurokit2
+librosa
+soundfile
+mcp>=1.2,<2
+pytest

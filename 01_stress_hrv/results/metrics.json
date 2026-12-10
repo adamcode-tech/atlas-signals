@@ -1,0 +1,22 @@
+{
+  "raw/logreg": {
+    "f1": 0.767,
+    "auc": 0.853,
+    "acc": 0.766
+  },
+  "raw/random_forest": {
+    "f1": 0.761,
+    "auc": 0.798,
+    "acc": 0.755
+  },
+  "personal/logreg": {
+    "f1": 0.919,
+    "auc": 0.973,
+    "acc": 0.922
+  },
+  "personal/random_forest": {
+    "f1": 0.951,
+    "auc": 0.981,
+    "acc": 0.953
+  }
+}
